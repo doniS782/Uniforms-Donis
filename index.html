@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es"
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIFORMS DONIS</title>
+    <link rel="stylesheet" href="styles.css">
+
+      <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CATALOGO UNIFORMES DONIS</title>
+</head>
+
+<body>
+
+    <header>
+      
+<div class="banner">
+            <img src="img/portada.jpeg" alt="Portada Uniformes Donis">
+            
+        </div>
+    </header>
+
+    <section class="catalogo">
+           
+            <header>
+                <section class="catalogo">
+        <h2>Nuestros Uniformes</h2>
+
+        <div class="contenedor">
+
+            <!-- LINEA 1 -->
+            <div class="producto">
+                <div class="cabecera"><span class="numero">01</span><span class="nombre">ALEMANIA</span></div>
+                <img src="img/alemania.jpeg" alt="Alemania">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">02</span><span class="nombre">ARGENTINA</span></div>
+                <img src="img/argentina.jpeg" alt="Argentina">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">03</span><span class="nombre">Atletico de Madrid</span></div>
+                <img src="img/atletico de madrid.jpeg" alt="Atletico de Madrid">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <!-- LINEA 2 -->
+            <div class="producto">
+                <div class="cabecera"><span class="numero">04</span><span class="nombre">BÉLGICA</span></div>
+                <img src="img/elgica.jpeg" alt="Belgica">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">05</span><span class="nombre">INGLATERRA</span></div>
+                <img src="img/inglaterrra.jpeg" alt="Inglaterra">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">06</span><span class="nombre">FRANCIA</span></div>
+                <img src="img/japon.jpeg" alt="japon">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <!-- LINEA 3 -->
+            <div class="producto">
+                <div class="cabecera"><span class="numero">07</span><span class="nombre">AC Milan</span></div>
+                <img src="img/milan.jpeg" alt="AC Milan">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">08</span><span class="nombre">BARCELONA</span></div>
+                <img src="img/barcelona.jpeg" alt="Barcelona">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">09</span><span class="nombre">Real Madrid</span></div>
+                <img src="img/madrid.jpeg" alt="Real Madrid">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <!-- LINEA 4 -->
+            <div class="producto">
+                <div class="cabecera"><span class="numero">10</span><span class="nombre">MANCHESTER CITY</span></div>
+                <img src="img/city.jpeg" alt="Man City">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">11</span><span class="nombre">PSG</span></div>
+                <img src="img/psg.jpeg" alt="PSG">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+            <div class="producto">
+                <div class="cabecera"><span class="numero">12</span><span class="nombre">Napoli</span></div>
+                <img src="img/napoli.jpeg" alt="Napoli">
+                <span class="precio">$10.50</span>
+                <p class="tallas">TALLAS: XS - S - M - L - XL - XXL</p>
+            </div>
+
+        </div>
+    </section>
+               
+<div id="modalUniforme" class="modal">
+  <div class="modal-content">
+    <span class="cerrar">X</span>
+    <img id="modalImagen" src="" alt="">
+    
+    <div class="modal-footer">
+      <div class="modal-header">
+        <h2 id="modalTitulo"></h2>
+        <p id="modalPrecio"></p>
+      </div>
+      
+      <ul class="specs">
+        <li>✅ Tallas exactas: XS - S - M - L - XL - XXL</li>
+        <li>✅ Nombre y Número personalizados</li>
+        <li>✅ Incluye Medias</li>
+      </ul>
+      
+      <a id="btnWhatsApp" href="#" target="_blank" class="btn-whatsapp">
+        Consultar Por Whatsapp
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+// SCRIPT PARA QUE FUNCIONE EL MODAL + WHATSAPP
+const modal = document.getElementById("modalUniforme");
+const cerrar = document.querySelector(".cerrar");
+const numeroWS = "50379902355"; // TU NUMERO
+
+document.querySelectorAll(".producto").forEach(producto => {
+  producto.addEventListener("click", function() {
+    const titulo = this.querySelector(".nombre").innerText;
+    const precio = this.querySelector(".precio").innerText;
+    const imagen = this.querySelector("img").src;
+    
+    document.getElementById("modalTitulo").innerText = titulo;
+    document.getElementById("modalPrecio").innerText = precio;
+    document.getElementById("modalImagen").src = imagen;
+    
+    // MENSAJE PERSONALIZADO PARA CADA UNIFORME
+    const mensaje = `¡Hola Donis Uniformes! 👋
+
+Me interesa ordenar el uniforme:
+
+◆ Modelo ${titulo}
+◆ Precio: ${precio}
+◆ Incluye personalización de nombre y número.
+
+¿Cómo podemos coordinar el pedido?`;
+    
+    document.getElementById("btnWhatsApp").href = `https://wa.me/${numeroWS}?text=${encodeURIComponent(mensaje)}`;
+    
+    modal.style.display = "block";
+  });
+});
+
+cerrar.onclick = () => modal.style.display = "none";
+window.onclick = (event) => { if(event.target == modal) modal.style.display = "none"; }
+</script>
+
+            </html>
